@@ -3,7 +3,7 @@
 > - [Were you on my server?](#were-you-on-my-server)<br>
 > - [How can I stop you joining my server?](#how-can-i-stop-you-joining-my-server)<br>
 > - [What should I be doing?](#what-should-i-be-doing)<br>
-> - [Other](#what-should-i-be-doing)
+> - [Other](#other-questions)
 
 
 ### Were you on my server?
