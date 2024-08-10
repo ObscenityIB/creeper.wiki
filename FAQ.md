@@ -10,7 +10,7 @@
 
 If the IGN was `creeper_dot_sh` and the IP was from the Sydney OVH node, **yes**.<br>
 If it was from another IP address, like the Academic Research Network, that was **likely** also me.<br>
-If the IP is from somewhere else and you have an offline server, **highly unlikely**.<br>
+If the IP is from somewhere else, and you have an offline server, **highly unlikely**.<br>
 If none of the above, also **highly unlikely**.<br>
 
 The following should appear in chat if there were no connection issues:
@@ -30,7 +30,7 @@ creeper_dot_sh left the game.
 
 In the case your sever is MEANT to be publicly accessible, like someone used this script on a VPS host or IP space you purchased.<br>
 You can do a few things.<br>
-The simplest is to **block** the IGN or IP address, but in the case your server is private or home-hosted, that **does not** solve the issue and you server is still open for **anyone** to join.<br>
+The simplest is to **block** the IGN or IP address, but in the case your server is private or home-hosted, that **does not** solve the issue and your server is still open for **anyone** to join.<br>
 
 ***
 
